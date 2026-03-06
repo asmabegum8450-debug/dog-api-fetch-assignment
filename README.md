@@ -8,4 +8,4 @@ Features:
 - Handle errors
 
 How to run:
-Open index.html in your browser.
+Open index.html in the browser.
